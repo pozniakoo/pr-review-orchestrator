@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-14",
+  "provider": "Vocareum Anthropic-compatible endpoint",
+  "reportsSourceReviewed": true,
+  "sessions": [
+    {
+      "pullRequest": 1,
+      "modelsObserved": [
+        "claude-sonnet-4-6"
+      ],
+      "agentsObserved": [
+        "code-quality-analyzer",
+        "refactoring-suggester",
+        "test-coverage-analyzer"
+      ],
+      "structuredOutputObserved": true,
+      "analyzedAt": "2026-12-14T20:57:28.686Z",
+      "durationMs": 218807,
+      "finalSummary": {
+        "totalFiles": 1,
+        "overallScore": 88,
+        "criticalIssues": 0,
+        "highPriorityTests": 4,
+        "refactoringOpportunities": 3
+      }
+    },
+    {
+      "pullRequest": 2,
+      "modelsObserved": [
+        "claude-sonnet-4-6"
+      ],
+      "agentsObserved": [
+        "code-quality-analyzer",
+        "refactoring-suggester",
+        "test-coverage-analyzer"
+      ],
+      "structuredOutputObserved": true,
+      "analyzedAt": "2026-12-14T20:56:39.011Z",
+      "durationMs": 347338,
+      "finalSummary": {
+        "totalFiles": 1,
+        "overallScore": 12,
+        "criticalIssues": 3,
+        "highPriorityTests": 6,
+        "refactoringOpportunities": 3
+      }
+    },
+    {
+      "pullRequest": 3,
+      "modelsObserved": [
+        "claude-sonnet-4-6"
+      ],
+      "agentsObserved": [
+        "code-quality-analyzer",
+        "refactoring-suggester",
+        "test-coverage-analyzer"
+      ],
+      "structuredOutputObserved": true,
+      "analyzedAt": "2026-12-14T21:04:59.677Z",
+      "durationMs": 500663,
+      "finalSummary": {
+        "totalFiles": 1,
+        "overallScore": 22,
+        "criticalIssues": 0,
+        "highPriorityTests": 6,
+        "refactoringOpportunities": 3
+      }
+    }
+  ],
+  "htmlChecks": [
+    {
+      "pullRequest": 1,
+      "html5ParseErrors": 0,
+      "scriptElements": 0
+    },
+    {
+      "pullRequest": 2,
+      "html5ParseErrors": 0,
+      "scriptElements": 0
+    },
+    {
+      "pullRequest": 3,
+      "html5ParseErrors": 0,
+      "scriptElements": 0
+    }
+  ]
+}
