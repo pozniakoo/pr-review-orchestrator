@@ -24,7 +24,9 @@ describe('Orchestrator', () => {
     const call = vi.mocked(query).mock.calls.at(-1)![0];
     expect(Object.keys(call.options!.agents!)).toHaveLength(3);
     expect(call.options!.allowedTools).toContain('Task');
-    expect(call.options!.agents!['code-quality-analyzer']!.tools).toContain('Skill');
+    for (const agent of Object.values(call.options!.agents!)) {
+      expect(agent.tools).toContain('Skill');
+    }
     expect(call.options!.mcpServers!.github).toMatchObject({ type: 'stdio' });
     expect(call.options!.model).toBe('unit-test-model');
     expect(call.options!.settingSources).toEqual(['project']);
